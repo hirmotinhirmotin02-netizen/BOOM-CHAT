@@ -25,7 +25,7 @@ app.post("/api/chat", async (req, res) => {
       });
     }
 
-    if (!process.env.GEMINI_API_KEY) {
+    if (!process.process.env.GEMINI_API_KEY
       return res.status(500).json(
         error: "AI API key is missing"
       });
