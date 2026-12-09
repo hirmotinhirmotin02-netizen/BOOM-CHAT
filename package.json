@@ -1,11 +1,10 @@
-
 {
   "name": "zevora-ai",
   "version": "1.0.0",
   "description": "ZEVORA AI - Your Personal AI Assistant",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.21.2",
